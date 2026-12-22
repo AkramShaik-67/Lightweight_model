@@ -116,5 +116,4 @@ Keep training and test data separate and consider identity or source-video overl
 - [External dataset: Deepfake and Real Images](https://www.kaggle.com/datasets/manjilkarki/deepfake-and-real-images)
 - [External dataset: Real and Fake Images for Image Forensics](https://www.kaggle.com/datasets/shivamardeshna/real-and-fake-images-dataset-for-image-forensics)
 - [External dataset: FaceForensics++ C23 Extracted Faces]( https://www.kaggle.com/datasets/gradientvoyager/faceforensics-c23-extracted-faces-100k)
-- [External dataset: Real and Fake Images for Image Forensics](https://www.kaggle.com/datasets/shivamardeshna/real-and-fake-images-dataset-for-image-forensics)
-- [External dataset: FaceForensics++ C23 Extracted Faces](https://www.kaggle.com/datasets/gradientvoyager/faceforensics-c23-extracted-faces-100k)
+
