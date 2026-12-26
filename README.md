@@ -1,4 +1,4 @@
-Lightweight HSViT with Model Compression
+Efficient Deepfake Detection Using a Lightweight Hybrid Swin Transformer and Vision Transformer with Explainable AI
 
 ## Overview
 
